@@ -371,7 +371,7 @@ let grp     = 'week';
 let charts  = {};
 
 // Access token injected at deploy time by GitHub Actions (valid ~1 hour)
-const ACCESS_TOKEN = '1000.381b9f7f403d3796c5bc29cc7b28f36f.4c27d27f11cc42f3a1bc53370f9d0b0e';
+const ACCESS_TOKEN = '1000.2933bf72e23311cdcd3e4ee3542db775.0bb0e6b72734280760012c81d9fd03eb';
 
 /* ââ AUTH ââ */
 function doLogin() {
@@ -387,7 +387,7 @@ function doLogin() {
 
 /* ââ TOKEN ââ */
 async function getToken() {
-  if (!ACCESS_TOKEN || ACCESS_TOKEN === '1000.381b9f7f403d3796c5bc29cc7b28f36f.4c27d27f11cc42f3a1bc53370f9d0b0e') {
+  if (!ACCESS_TOKEN || ACCESS_TOKEN === '1000.2933bf72e23311cdcd3e4ee3542db775.0bb0e6b72734280760012c81d9fd03eb') {
     throw new Error('Dashboard not yet deployed â token not injected. Please run the GitHub Actions workflow.');
   }
   return ACCESS_TOKEN;
